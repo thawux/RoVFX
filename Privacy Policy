@@ -1,0 +1,61 @@
+Last updated: June 11th 2026
+
+Server Data Collection
+--
+
+The bot may collect and store the following data when users interact with it's features:
+
+- Discord UserIDs
+- Discord usernames
+- Marketplace warning history
+- Scammer report logs
+- Scammer report proof and summaries
+- Portfolio settings
+
+This data is used to:
+
+- Track marketplace warnings & punishments
+- Apply, track & automatically remove marketplace bans
+- Log scammer reports and store proof
+- Re-apply scammer roles when users logged as scammers attempt to rejoin
+- Manage portfolio settings in the marketplace forum
+
+Message Data Collection
+--
+
+The bot may read and process messages for the following reasons
+
+- Detecting X/Twitter links and re-formatting them into FXTwitter links for proper embedding
+- Processing portfolio setups
+- Enforcing portfolio privacy settings
+- Detecting when a user is the owner of their portfolio thread
+
+Data Storage
+--
+
+The bot stores data locally in .json files,
+portfolio application data is temporary and is only held while the user is completing the application flow.
+
+Data Sharing
+--
+
+Data is not shared or sold with any third parties.
+
+The following data may be available to server moderators:
+- Marketplace warns
+- Scam logs
+- Moderation records
+
+Data Removal
+--
+
+Users may contact @Thawux / <@919374018606428260> to request removal of stored data where appropriate.
+
+Some moderation or scam records may be retained if needed for protection, scam logs and evidence are required to be documented.
+
+When a portfolio post is deleted, its saved portfolio settings/data are removed
+
+Security & Contact / Queries
+--
+
+Access to the bot is limited to @Thawux / <@919374018606428260>, contact this user for any requests, queries or concerns.
